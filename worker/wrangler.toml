@@ -5,10 +5,10 @@ compatibility_date = "2026-08-03"
 [[d1_databases]]
 binding = "DB"
 database_name = "navigate-design-studio"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "5c2d6aa9-abab-432a-a5ec-4a107bb09fd3"
 
 [vars]
-ALLOWED_ORIGINS = "https://YOUR_GITHUB_USERNAME.github.io,http://localhost:5173"
+ALLOWED_ORIGINS = "https://manyweather.github.io,http://localhost:5173,http://127.0.0.1:5173"
 
 # Configure these with `wrangler secret put`, never in this file:
 # NAVIGATE_WORKSHOP_ACCESS_CODE
