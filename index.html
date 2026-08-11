@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#780032" />
+    <meta
+      name="description"
+      content="Navigate Design Studio is a student-partner workspace for shaping educational transition experiences."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Navigate Design Studio" />
+    <meta property="og:description" content="Student Design Partners shaping educational transition experiences." />
+    <meta property="og:image" content="%BASE_URL%og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Navigate Design Studio" />
+    <meta name="twitter:description" content="Student Design Partners shaping educational transition experiences." />
+    <meta name="twitter:image" content="%BASE_URL%og.png" />
+    <title>Navigate Design Studio</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      if (window.location.protocol === "file:") {
+        document.getElementById("root").innerHTML = `
+          <main style="max-width:720px;margin:12vh auto;padding:32px;font:18px/1.6 system-ui,-apple-system,sans-serif;color:#292529">
+            <p style="color:#780032;font-weight:700;letter-spacing:.08em;text-transform:uppercase">Navigate Design Studio</p>
+            <h1 style="font-size:clamp(32px,6vw,52px);line-height:1.08;margin:.2em 0">Open the workspace through its local preview</h1>
+            <p>This project cannot run by double-clicking its HTML file. From this folder, run <strong>pnpm dev</strong>, then open:</p>
+            <p><strong>http://localhost:5173/navigate-design-studio/</strong></p>
+            <p style="color:#625c60">The same application will open normally after it is published through GitHub Pages.</p>
+          </main>`;
+      }
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

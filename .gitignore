@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.env.local
+public/experiences/*.html
+src/generated/experience-manifest.ts
+playwright-report/
+test-results/
+.wrangler/
+*.log
+.preview/
+*.tsbuildinfo
+workshop-assets/screenshots/03-before-day-one.png

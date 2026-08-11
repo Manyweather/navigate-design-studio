@@ -1,0 +1,17 @@
+name = "navigate-design-studio-api"
+main = "src/index.js"
+compatibility_date = "2026-08-03"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "navigate-design-studio"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+[vars]
+ALLOWED_ORIGINS = "https://YOUR_GITHUB_USERNAME.github.io,http://localhost:5173"
+
+# Configure these with `wrangler secret put`, never in this file:
+# NAVIGATE_WORKSHOP_ACCESS_CODE
+# GENESIS_ACCESS_CODE
+# GENESIS_SHEETS_WEBHOOK_URL
+# GENESIS_SHEETS_SHARED_SECRET
